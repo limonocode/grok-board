@@ -1,0 +1,22 @@
+[project]
+name = "grokboard-server"
+version = "0.0.1"
+description = "Self-hosted server for grok-board: accounts, per-user memory, xAI realtime bridge"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = ["websockets>=12"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-asyncio>=0.23"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["grokboard*"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests", "../e2e"]
+markers = ["pending: feature not implemented yet (TDD placeholder)"]

@@ -1,0 +1,1 @@
+LVGL snapshot tests: render each CRT screen (21 emotions, listening, speaking, thinking, weather, clock, wallpaper) to 240×240 PNG under QEMU and compare with references in this folder (tolerance-based). Pending until M4.
